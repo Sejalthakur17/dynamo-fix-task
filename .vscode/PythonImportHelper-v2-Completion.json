@@ -1,0 +1,98 @@
+[
+    {
+        "label": "json,",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json.",
+        "description": "json.",
+        "detail": "json.",
+        "documentation": {}
+    },
+    {
+        "label": "Counter",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "Counter",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "test_report_exists",
+        "kind": 2,
+        "importPath": "tests.test_outputs",
+        "description": "tests.test_outputs",
+        "peekOfCode": "def test_report_exists():\n    \"\"\"Criterion 1: /app/report.json exists and is valid JSON.\"\"\"\n    assert REPORT_PATH.exists(), \"no report.json found\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert isinstance(data, dict), \"report.json must be a JSON object\"\ndef test_total_requests():\n    \"\"\"Criterion 2: total_requests equals 6.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"total_requests\") == 6, \\\n        f\"expected total_requests=6, got {data.get('total_requests')}\"",
+        "detail": "tests.test_outputs",
+        "documentation": {}
+    },
+    {
+        "label": "test_total_requests",
+        "kind": 2,
+        "importPath": "tests.test_outputs",
+        "description": "tests.test_outputs",
+        "peekOfCode": "def test_total_requests():\n    \"\"\"Criterion 2: total_requests equals 6.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"total_requests\") == 6, \\\n        f\"expected total_requests=6, got {data.get('total_requests')}\"\ndef test_unique_ips():\n    \"\"\"Criterion 3: unique_ips equals 3.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"unique_ips\") == 3, \\\n        f\"expected unique_ips=3, got {data.get('unique_ips')}\"",
+        "detail": "tests.test_outputs",
+        "documentation": {}
+    },
+    {
+        "label": "test_unique_ips",
+        "kind": 2,
+        "importPath": "tests.test_outputs",
+        "description": "tests.test_outputs",
+        "peekOfCode": "def test_unique_ips():\n    \"\"\"Criterion 3: unique_ips equals 3.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"unique_ips\") == 3, \\\n        f\"expected unique_ips=3, got {data.get('unique_ips')}\"\ndef test_top_path():\n    \"\"\"Criterion 4: top_path is /index.html.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"top_path\") == \"/index.html\", \\\n        f\"expected top_path='/index.html', got {data.get('top_path')}\"",
+        "detail": "tests.test_outputs",
+        "documentation": {}
+    },
+    {
+        "label": "test_top_path",
+        "kind": 2,
+        "importPath": "tests.test_outputs",
+        "description": "tests.test_outputs",
+        "peekOfCode": "def test_top_path():\n    \"\"\"Criterion 4: top_path is /index.html.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"top_path\") == \"/index.html\", \\\n        f\"expected top_path='/index.html', got {data.get('top_path')}\"",
+        "detail": "tests.test_outputs",
+        "documentation": {}
+    },
+    {
+        "label": "REPORT_PATH",
+        "kind": 5,
+        "importPath": "tests.test_outputs",
+        "description": "tests.test_outputs",
+        "peekOfCode": "REPORT_PATH = Path(\"/app/report.json\")\ndef test_report_exists():\n    \"\"\"Criterion 1: /app/report.json exists and is valid JSON.\"\"\"\n    assert REPORT_PATH.exists(), \"no report.json found\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert isinstance(data, dict), \"report.json must be a JSON object\"\ndef test_total_requests():\n    \"\"\"Criterion 2: total_requests equals 6.\"\"\"\n    data = json.loads(REPORT_PATH.read_text())\n    assert data.get(\"total_requests\") == 6, \\",
+        "detail": "tests.test_outputs",
+        "documentation": {}
+    }
+]
